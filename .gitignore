@@ -1,0 +1,19 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment
+venv/
+.venv/
+env/
+
+# Ignore database and uploaded files (personal data)
+data/*.db
+pdfs/*
+*.db
+
+# Windows / macOS junk files
+.DS_Store
+Thumbs.db
